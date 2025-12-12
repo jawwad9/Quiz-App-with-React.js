@@ -48,13 +48,13 @@ function App() {
     const correctAnswer = questions[questionIndex].correctAnswer;
 
     if (selectedValue === correctAnswer) {
-      setScore(score + 10); // ✅ 10 marks per question
+      setScore(score + 10); // ✅ 10 marks pdafsgbccbfzxgbcbxvbcxvx er question
     }
 
     if (questionIndex < questions.length - 1) {
       setQuestionIndex(questionIndex + 1);
     } else {
-      setShowModal(true); // ✅ Show modal when quiz ends
+      setShowModal(true); // ✅ Show modal wheSzcvxfn quiz ends
     }
   }
 
